@@ -2,6 +2,7 @@
 // @name         Workbench Sideline Reason Tracker
 // @namespace    https://workbench.cors.amazon.dev/
 // @version      7.3.7
+// @author       Diana Damian (damdiana)
 // @description  Intercepts sideline button, forces reason selection, logs to SharePoint via a hidden background tab.
 // @match        https://workbench.cors.amazon.dev/*
 // @match        https://amazoneur.sharepoint.com/sites/SidelineReasons*
