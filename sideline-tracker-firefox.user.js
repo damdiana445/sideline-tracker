@@ -6,8 +6,8 @@
 // @description  Intercepts sideline button, forces reason selection, logs to SharePoint via a hidden background tab.
 // @match        https://workbench.cors.amazon.dev/*
 // @match        https://amazoneur.sharepoint.com/sites/SidelineReasons*
-// @updateURL    https://gist.githubusercontent.com/damdiana445/325a9e7009c44d54481e8f32acbfa7b9/raw/sideline-tracker-firefox.user.js
-// @downloadURL  https://gist.githubusercontent.com/damdiana445/325a9e7009c44d54481e8f32acbfa7b9/raw/sideline-tracker-firefox.user.js
+// @updateURL    https://damdiana445.github.io/sideline-tracker/sideline-tracker-firefox.user.js
+// @downloadURL  https://damdiana445.github.io/sideline-tracker/sideline-tracker-firefox.user.js
 // @grant        none
 // @sandbox      raw
 // @run-at       document-idle
@@ -22,7 +22,7 @@
     // Script version — logged to SharePoint (ScriptVersion column) on every record.
     const SCRIPT_VERSION   = '7.3.7-ff1';
     // Published raw script URL used by the auto update check.
-    const UPDATE_URL       = 'https://gist.githubusercontent.com/damdiana445/325a9e7009c44d54481e8f32acbfa7b9/raw/sideline-tracker-firefox.user.js';
+   const UPDATE_URL = 'https://damdiana445.github.io/sideline-tracker/sideline-tracker-firefox.user.js';
 
     // Holds the ASIN of the most recently submitted sideline so that
     // attachSummaryListener() can mark the right record as audited even
